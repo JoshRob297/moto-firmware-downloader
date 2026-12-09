@@ -1,0 +1,65 @@
+name: Bug report
+description: Report a defect in MFD
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Redact your IMEI, serial number and JWT token before posting. `mfd doctor` output is required for any network or authentication failure.
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: A clear and concise description of what the bug is.
+    validations:
+      required: true
+  - type: textarea
+    id: device
+    attributes:
+      label: Device information
+      description: Device model, carrier/region, OS and version, Node.js version, MFD version and install method.
+      placeholder: |
+        Device Model: XT2435-1
+        Carrier / Region: retla
+        OS: Ubuntu 24.04
+        Node.js: v20.11.0
+        MFD: v1.3.4 (installer script)
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Output of mfd doctor
+      description: Required for any network or authentication failure.
+      render: shell
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run command: mfd imei XT2435-1 ...
+        2. See error output: ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Terminal logs
+      description: Paste error output with credentials and identifiers removed.
+      render: shell
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I removed my IMEI, serial number and token from this report
+          required: true
