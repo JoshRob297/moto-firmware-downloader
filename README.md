@@ -1,5 +1,7 @@
 # Moto Firmware Downloader (MFD)
 
+**English** | [Español](README.es.md)
+
 [![Latest Release](https://img.shields.io/github/v/release/JoshRob297/moto-firmware-downloader.svg)](https://github.com/JoshRob297/moto-firmware-downloader/releases/latest)
 [![CI](https://github.com/JoshRob297/moto-firmware-downloader/actions/workflows/ci.yml/badge.svg)](https://github.com/JoshRob297/moto-firmware-downloader/actions/workflows/ci.yml)
 [![Node Version](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen.svg)](https://nodejs.org/)
